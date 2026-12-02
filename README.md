@@ -9,7 +9,6 @@ Explore micro-mobility patterns through Divvy (Chicago) and Austin bike-sharing 
 - **Insights on Urban Mobility** – Compare Chicago and Austin micro-mobility behavior.
 
 ## Structure
-
 ```
 Project/
 │
